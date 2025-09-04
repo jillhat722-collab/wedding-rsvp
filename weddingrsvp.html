@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding RSVP</title>
+  <style>
+    body {
+      font-family: "Halimum", Arial, sans-serif;
+      background: #DB956B(99.04% 0.15 1.66);
+      color: #797C63;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      margin-top: 0.5rem;
+      padding: 0.6rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    button {
+      background: #b38b59; /* gold-ish accent */
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 1.5rem;
+      border: none;
+    }
+    button:hover {
+      background: #9c774c;
+    }
+    small {
+      display: block;
+      margin-top: 1rem;
+      text-align: center;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>RSVP</h1>
+    <p style="text-align:center;">Please let us know if you can celebrate with us — thank you!</p>
+
+    <!-- FORM -->
+    <form action="https://script.google.com/macros/s/AKfycbwrxrKmuYhlmXVFap-Iqm_jijQcjTXYmI3XQcTQ47LSjejCgt5tS_cuPDY9VKhuDQY/exec" method="POST" target="_blank">
+      <label for="name">Your full name *</label>
+      <input type="text" id="name" name="Name" required />
+
+      <label for="email">Email (for confirmation)</label>
+      <input type="email" id="email" name="Email" />
+
+      <label for="attend">Will you attend? *</label>
+      <select id="attend" name="Attending" required>
+        <option value="">Select…</option>
+        <option value="Yes">Yes, I’ll be there!</option>
+        <option value="No">Sorry, can’t make it</option>
+      </select>
+
+      <label for="party">How many in your party?</label>
+      <select id="party" name="Guests">
+        <option value="">Select…</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5+">5+</option>
+      </select>
+
+      <label for="meal">Meal preference</label>
+      <select id="meal" name="Meal">
+        <option value="">Select…</option>
+        <option value="Chicken">Chicken</option>
+        <option value="Beef">Beef</option>
+        <option value="Fish">Fish</option>
+        <option value="Vegetarian">Vegetarian</option>
+        <option value="Vegan">Vegan</option>
+      </select>
+
+      <label for="song">Song request</label>
+      <input type="text" id="song" name="SongRequest" />
+
+      <label for="message">Message for the couple</label>
+      <textarea id="message" name="Message"></textarea>
+
+      <button type="submit">Submit RSVP</button>
+    </form>
+
+    <small>We’ll never share your information.  
+    Having trouble? Email us at jillhat722@gmail.com.</small>
+  </div>
+</body>
+</html>
